@@ -1,0 +1,222 @@
+body{
+     
+    margin-top: 5%;
+    
+}
+
+.nav{ /*navbar*/
+    display: flex;
+    margin-left: 40%;
+}
+
+.name{
+    color:white;
+    font-size: 1.4rem;
+    margin-top: 0.5%;
+}
+
+#report{  /*report button*/
+    margin-left: 10%;
+    background-color: rgb(193, 109, 109);
+    border:none;
+    color:white;
+    padding:10px;
+    border-radius: 10px;
+}
+
+#setting{  /*setting button*/
+    margin-left: 2%;
+    background-color: rgb(193, 109, 109);
+    border:none;
+    color:white;
+    padding:10px;
+    border-radius: 10px;
+}
+
+#sign_in{  /*sign in button*/
+    margin-left: 2%;
+    background-color: rgb(193, 109, 109);
+    border:none;
+    color:white;
+    padding:10px;
+    border-radius: 10px;
+}
+
+.main{ /*pomodoro*/
+    margin-top: 5%;
+    margin-left: 30%;
+    border:none;
+    color:white;
+    border-radius: 10px;
+    width: 600px;
+    height:400px;
+}
+
+.cont{/*pomodoro container*/
+    padding:40px 90px;
+    transition: background-color 0.5s ease;   /*for color change when changing the medium*/
+    border-radius: 10px;
+}
+
+.cont.pomodoro {
+  background-color: rgb(237, 138, 138); /* light red for work */
+}
+
+.cont.short {
+  background-color: #66bb6a; /* green for short break */
+}
+
+.cont.long {
+  background-color: #64b5f6; /* blue for long break */
+}
+
+ 
+
+
+#pomo{ /*pomodoro button*/
+    background-color: transparent;
+    border:none;
+    color:white;
+    padding:10px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+}
+
+#short{ /*short button*/
+    background: transparent;
+    font-size: 1.2rem;
+    margin-left: 5%;
+    border:none;
+    color:white;
+    padding:10px;
+    border-radius: 10px;
+}
+
+#long{ /*long button*/
+    background-color:transparent;
+    font-size: 1.2rem;
+    margin-left: 5%;
+    border:none;
+    color:white;
+    padding:10px;
+    border-radius: 10px;
+}
+
+.timer{ /*time*/
+    margin-left:10% ;
+    font-size: 10rem;
+}
+
+#start{/*start button*/
+    margin-left: 30%;
+    padding:20px 60px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:none;
+    color:rgb(186, 73, 73);
+}
+
+#stop{ /*stop button*/
+    margin-left: 30%;
+    padding:20px 60px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:none;
+    color:rgb(186, 73, 73);
+}
+
+.tasks{ /*tasks container*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.op{ /*first part of the task section*/
+    display: flex;
+    flex-direction: row;
+    padding:50px;
+}
+
+.title{ /* 'Task' title*/
+    margin-left: 10%;
+    color:white;
+    font-size: 1.5rem;
+    
+}
+
+.lists ol{ /*task container*/
+    list-style-type: none; /*to remove the numbering for each task*/
+    border:none;
+}
+
+
+.lists li{ /*for each task*/
+    border: 2px solid blue;
+    padding:10px 20px;
+    color:orange;
+    background-color: white;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+ 
+
+#add{ /*button to add tasks*/
+    background-color: orange;
+    color:rgba(255, 255, 255, 0.825);
+    padding:20px 150px;
+    border: blue solid;
+    border-radius: 10px;
+
+}
+
+
+#inp{ /*input form*/
+    margin-bottom: 10px;
+    margin-right:10px;
+    padding:10px 20px;
+    border-radius: 10px;
+}
+
+#save{ /*'save' button*/
+    padding:5px 5px;
+    border-radius: 10px;
+    margin-right: 5px;
+}
+
+#cancel{ /* 'cancel' button*/
+    padding:5px 5px;
+    border-radius: 10px;
+}
+
+#del{ /*button to delete tasks*/
+    padding:5px 5px;
+    border-radius: 10px;
+    margin-left: 20px;
+
+}
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
